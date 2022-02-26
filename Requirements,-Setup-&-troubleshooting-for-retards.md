@@ -1,6 +1,6 @@
 Index:
-1. Requirements
-2. Setup
+1. [Requirements](#requirements)
+2. [Setup](#setup)
 3. Troubleshooting for retards
 
 # Requirements
